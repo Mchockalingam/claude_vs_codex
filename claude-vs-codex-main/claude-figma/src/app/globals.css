@@ -1,0 +1,120 @@
+@import "tailwindcss";
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;800;900&family=Work+Sans:wght@400;700&display=swap');
+
+@theme {
+  /* Exact Figma Colors */
+  --color-background: #f6f6f6;
+  --color-foreground: #2f2f2f;
+  --color-black: #000000;
+  --color-dark: #111111;
+  --color-muted: #dddddd;
+  --color-accent: #ffdd81;
+  --color-accent-alt: #ffde81;
+  --color-white: #ffffff;
+  --color-brown: #49342f;
+  
+  /* Exact Figma Typography */
+  --font-display: "Playfair Display", serif;
+  --font-sans: "Work Sans", ui-sans-serif, system-ui, sans-serif;
+  
+  /* Exact Figma Border Radii */
+  --radius-xs: 0.25rem; /* 4px */
+  --radius-sm: 0.75rem; /* 12px */
+  --radius-md: 1.5rem; /* 24px */
+  --radius-lg: 2.5rem; /* 40px */
+  --radius-xl: 3.125rem; /* 50px */
+  --radius-2xl: 3.75rem; /* 60px */
+  --radius-full: 6.25rem; /* 100px */
+  
+  /* Exact Figma Spacing */
+  --spacing-2xs: 0.5rem; /* 8px */
+  --spacing-xs: 0.625rem; /* 10px */
+  --spacing-sm: 1.125rem; /* 18px */
+  --spacing-md: 1.5rem; /* 24px */
+  --spacing-lg: 2.5rem; /* 40px */
+  --spacing-xl: 5rem; /* 80px */
+}
+
+:root {
+  color-scheme: light;
+}
+
+html, body, #__next {
+  height: 100%;
+}
+
+body {
+  @apply bg-[--color-background] text-[--color-foreground] font-sans antialiased;
+  font-feature-settings: 'liga' 1, 'calt' 1;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+.container-responsive {
+  @apply mx-auto w-full max-w-[1710px] px-4 md:px-6 lg:px-[175px];
+}
+
+.content-width {
+  @apply w-full max-w-[1360px] mx-auto;
+}
+
+/* Responsive section heights */
+@media (max-width: 1024px) {
+  .content-width {
+    @apply px-6;
+  }
+}
+
+@media (max-width: 768px) {
+  .content-width {
+    @apply px-4;
+  }
+  
+  /* Override fixed heights on mobile for better responsive behavior */
+  .content-width[class*="h-["] {
+    @apply h-auto min-h-[300px] py-12;
+  }
+}
+
+.card {
+  @apply bg-white shadow-sm rounded-lg border border-neutral-200;
+}
+
+.card-muted {
+  @apply bg-neutral-50 shadow-sm rounded-lg border border-neutral-200;
+}
+
+/* Exact Figma Typography Classes */
+.text-display-xl {
+  @apply font-[--font-display] text-[64px] leading-[85.3px] font-black;
+}
+
+.text-display-lg {
+  @apply font-[--font-display] text-[60px] leading-[80px] font-black;
+}
+
+.text-heading-xl {
+  @apply font-[--font-sans] text-[40px] leading-[53.3px] font-bold;
+}
+
+.text-heading-lg {
+  @apply font-[--font-sans] text-[22px] leading-[30px] font-bold;
+}
+
+.text-body-lg {
+  @apply font-[--font-sans] text-[20px] leading-[27px] font-normal;
+}
+
+.text-body-md {
+  @apply font-[--font-sans] text-[18px] leading-[24px] font-normal;
+}
+
+.text-body-sm {
+  @apply font-[--font-sans] text-[16px] leading-[23.5px] font-normal;
+}
+
+.text-caption {
+  @apply font-[--font-sans] text-[16px] leading-[18.8px] font-normal;
+}
+
+

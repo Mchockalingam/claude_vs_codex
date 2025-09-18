@@ -1,0 +1,31 @@
+[
+  {
+    "cron": "0 9 * * *",
+    "timezone": "America/New_York",
+    "nextExecution": "2025-09-10T13:00:00.000Z",
+    "created": "2025-09-09T15:03:11.858Z",
+    "id": "hello-world-ny"
+  },
+  {
+    "cron": "0 9 * * *",
+    "timezone": "Asia/Kolkata",
+    "nextExecution": "2025-09-10T03:30:00.000Z",
+    "created": "2025-09-09T15:03:11.869Z",
+    "id": "hello-world-kolkata"
+  },
+  {
+    "cron": "0 9 * * 1",
+    "timezone": "UTC",
+    "nextExecution": "2025-09-15T09:00:00.000Z",
+    "created": "2025-09-09T15:03:11.872Z",
+    "id": "monday-reminder"
+  },
+  {
+    "cron": "*/30 * * * * *",
+    "timezone": "America/New_York",
+    "nextExecution": "2025-09-09T15:04:30.000Z",
+    "created": "2025-09-09T15:03:11.873Z",
+    "lastExecution": "2025-09-09T15:04:00.008Z",
+    "id": "test-frequent"
+  }
+]
