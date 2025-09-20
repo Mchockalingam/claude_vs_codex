@@ -1,6 +1,6 @@
 # Claude vs Codex: AI Coding Comparison
 
-A practical comparison between Claude Code and OpenAI Codex, testing their capabilities on real-world development tasks using Model Context Protocol (MCP) tools. Built with [Rube MCP](https://rube.composio.dev) by [Composio](https://composio.dev).
+A practical comparison between Claude Code and OpenAI Codex, testing their capabilities on real-world development tasks using Model Context Protocol (MCP) tools.
 
 ## Overview
 
